@@ -8,7 +8,7 @@ We believe every African language deserves representation in AI. Our projects ma
 
 Our three most-starred repositories.
 
-- [africa-corpus-builder](https://github.com/AfriSpeech/africa-corpus-builder) — Get access to monolingual and parallel data for 693 African languages (14★)
+- [africa-tts](https://github.com/AfriSpeech/africa-tts) — Open-source text-to-speech for 92 African languages and English, with voice cloning and experimental support for 657 additional languages. Runs on ordinary CPUs, with streaming and mobile deployment support.
 - [africa-g2p](https://github.com/AfriSpeech/africa-g2p) — Rule-based grapheme-to-phoneme (G2P) for 400+ African languages (14★)
 - [afrispeech-selector](https://github.com/AfriSpeech/afrispeech-selector) — Easy access to speech data across 142 African languages for training TTS and ASR models. (14★)
 
